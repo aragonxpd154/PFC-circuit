@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 -8 196 244">
+  <title>ObelLab</title>
+  <path d="M110 60 L128 34 L146 60 L156 200 H100 Z" fill="#6B72A8"/>
+  <path d="M128 34 L146 60 L156 200 H128 Z" fill="#4F568C"/>
+  <rect x="84" y="208" width="88" height="16" rx="5" fill="#6B72A8"/>
+  <g fill="none" stroke="#F59E0B" stroke-width="10" stroke-linecap="round">
+    <path d="M88 26 A 44 44 0 0 0 88 78"/><path d="M168 26 A 44 44 0 0 1 168 78"/>
+    <path d="M62 8 A 74 74 0 0 0 62 96" opacity=".55"/><path d="M194 8 A 74 74 0 0 1 194 96" opacity=".55"/>
+  </g>
+</svg>

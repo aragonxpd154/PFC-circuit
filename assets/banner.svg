@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640">
+  <defs>
+    <radialGradient id="OLglow" cx="0.72" cy="0.38" r="0.6"><stop offset="0" stop-color="#14532D" stop-opacity="0.75"/><stop offset="1" stop-color="#070918" stop-opacity="0"/></radialGradient>
+    <pattern id="OLpontos" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1E2250"/></pattern>
+  </defs>
+  <rect width="1280" height="640" fill="#070918"/>
+  <rect width="1280" height="640" fill="url(#OLglow)"/>
+  <rect width="1280" height="640" fill="url(#OLpontos)" opacity="0.7"/>
+  <svg x="110" y="170" width="300" height="300" viewBox="0 0 512 512" >
+  <title>Tensão e corrente em fase</title>
+  <defs><linearGradient id="LAf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14183A"/><stop offset="1" stop-color="#090B1F"/></linearGradient><radialGradient id="LAb" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#FBBF24" stop-opacity="0.6"/><stop offset="1" stop-color="#FBBF24" stop-opacity="0"/></radialGradient></defs>
+  <rect width="512" height="512" rx="116" fill="url(#LAf)"/>
+  <path d="M84 256 H428 M84 104 V408" stroke="#363E80" stroke-width="6" stroke-linecap="round"/>
+  <path d="M84.0 256.0 L89.7 242.0 L95.5 228.1 L101.2 214.6 L106.9 201.5 L112.7 189.0 L118.4 177.2 L124.1 166.3 L129.9 156.4 L135.6 147.6 L141.3 140.0 L147.1 133.6 L152.8 128.6 L158.5 124.9 L164.3 122.7 L170.0 122.0 L175.7 122.7 L181.5 124.9 L187.2 128.6 L192.9 133.6 L198.7 140.0 L204.4 147.6 L210.1 156.4 L215.9 166.3 L221.6 177.2 L227.3 189.0 L233.1 201.5 L238.8 214.6 L244.5 228.1 L250.3 242.0 L256.0 256.0 L261.7 270.0 L267.5 283.9 L273.2 297.4 L278.9 310.5 L284.7 323.0 L290.4 334.8 L296.1 345.7 L301.9 355.6 L307.6 364.4 L313.3 372.0 L319.1 378.4 L324.8 383.4 L330.5 387.1 L336.3 389.3 L342.0 390.0 L347.7 389.3 L353.5 387.1 L359.2 383.4 L364.9 378.4 L370.7 372.0 L376.4 364.4 L382.1 355.6 L387.9 345.7 L393.6 334.8 L399.3 323.0 L405.1 310.5 L410.8 297.4 L416.5 283.9 L422.3 270.0 L428.0 256.0" fill="none" stroke="#34D399" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84.0 256.0 L89.7 248.3 L95.5 240.6 L101.2 233.1 L106.9 225.9 L112.7 219.0 L118.4 212.5 L124.1 206.5 L129.9 201.0 L135.6 196.1 L141.3 191.9 L147.1 188.4 L152.8 185.6 L158.5 183.6 L164.3 182.4 L170.0 182.0 L175.7 182.4 L181.5 183.6 L187.2 185.6 L192.9 188.4 L198.7 191.9 L204.4 196.1 L210.1 201.0 L215.9 206.5 L221.6 212.5 L227.3 219.0 L233.1 225.9 L238.8 233.1 L244.5 240.6 L250.3 248.3 L256.0 256.0 L261.7 263.7 L267.5 271.4 L273.2 278.9 L278.9 286.1 L284.7 293.0 L290.4 299.5 L296.1 305.5 L301.9 311.0 L307.6 315.9 L313.3 320.1 L319.1 323.6 L324.8 326.4 L330.5 328.4 L336.3 329.6 L342.0 330.0 L347.7 329.6 L353.5 328.4 L359.2 326.4 L364.9 323.6 L370.7 320.1 L376.4 315.9 L382.1 311.0 L387.9 305.5 L393.6 299.5 L399.3 293.0 L405.1 286.1 L410.8 278.9 L416.5 271.4 L422.3 263.7 L428.0 256.0" fill="none" stroke="#FBBF24" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="170" cy="182" r="58" fill="url(#LAb)"/><circle cx="170" cy="182" r="18" fill="#FEF3C7"/>
+</svg>
+  <text x="472" y="282" font-family="Inter Display" font-weight="700" font-size="150" fill="#EEF0FF" letter-spacing="-5.0">pfc-circuit<tspan fill="#FBBF24">.</tspan></text>
+  <text x="476" y="350" font-family="Inter" font-size="30" fill="#A9AFD6">Controle PFC e PWM de uma fonte ATX,</text>
+  <text x="476" y="392" font-family="Inter" font-size="30" fill="#A9AFD6">refeito como projeto aberto no KiCad.</text>
+  <rect x="476" y="430" width="149" height="58" rx="10" fill="#0E1233" stroke="#2B3170"/>
+  <text x="498" y="468" font-family="DejaVu Sans Mono" font-size="25" fill="#A5B4FC">CM6800G</text>
+  <text x="651" y="468" font-family="Inter" font-size="22" fill="#6B72A8">KiCad · ngspice · Python</text>
+  <g transform="translate(1062 552) scale(0.2)"><path d="M110 60 L128 34 L146 60 L156 200 H100 Z" fill="#EEF0FF"/>
+  <path d="M128 34 L146 60 L156 200 H128 Z" fill="#A9AFD6"/>
+  <rect x="84" y="208" width="88" height="16" rx="5" fill="#EEF0FF"/>
+  <g fill="none" stroke="#FBBF24" stroke-width="10" stroke-linecap="round">
+    <path d="M88 26 A 44 44 0 0 0 88 78"/><path d="M168 26 A 44 44 0 0 1 168 78"/>
+    <path d="M62 8 A 74 74 0 0 0 62 96" opacity=".55"/><path d="M194 8 A 74 74 0 0 1 194 96" opacity=".55"/>
+  </g></g>
+  <text x="1112" y="588" font-family="Inter Display" font-weight="700" font-size="30" fill="#EEF0FF">Obel<tspan fill="#FBBF24">Lab</tspan></text>
+</svg>
